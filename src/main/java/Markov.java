@@ -53,7 +53,7 @@ public class Markov
     /**
      * Reads a file and processes each line.
      *
-     * @param filename name of the file
+     * @param filename this is the name of the file
      */
     public void addFromFile(String filename)
     {
@@ -67,13 +67,14 @@ public class Markov
             }
 
             input.close();
-        } catch (FileNotFoundException e) {
+        } catch (FileNotFoundException e)
+        {
             System.out.println("Error: could not open file " + filename);
         }
     }
 
     /**
-     * Processes a line of text into words.
+     * This processes a line of text into words.
      *
      * @param line the line to process
      */
@@ -160,7 +161,6 @@ public class Markov
 
     /**
      * Returns a random word from the list.
-     *
      * @param word the key
      * @return random word
      */
@@ -208,7 +208,6 @@ public class Markov
 
     /**
      * Converts HashMap to string.
-     *
      * @return string representation
      */
     public String toString() {
