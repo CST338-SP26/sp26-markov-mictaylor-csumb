@@ -6,7 +6,7 @@ public class Main {
         markov.addFromFile("phrases.txt");
         markov.addFromFile("azkaban.txt");
         markov.addFromFile("hamlet.txt");
-        markov.addFromFile("twok.txt");
+        
 
         System.out.println(markov);
         for (int i = 0; i < 150; i ++){
