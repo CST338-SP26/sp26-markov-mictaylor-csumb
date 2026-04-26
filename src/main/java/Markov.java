@@ -138,10 +138,8 @@ public class Markov
         {
             return "";
         }
-
         String currentWord = randomWord(BEGINS_SENTENCE);
         String sentence = currentWord;
-
         while (!endsWithPunctuation(currentWord))
         {
             currentWord = randomWord(currentWord);
@@ -167,14 +165,12 @@ public class Markov
         {
             return "";
         }
-
         ArrayList<String> nextWords = words.get(word);
 
         if (nextWords == null || nextWords.isEmpty())
         {
             return "";
         }
-
         int index = random.nextInt(nextWords.size());
         return nextWords.get(index);
     }
