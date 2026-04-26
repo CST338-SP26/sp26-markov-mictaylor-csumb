@@ -111,7 +111,6 @@ public class Markov
         {
             return;
         }
-
         if (endsWithPunctuation(prevWord))
         {
             words.get(BEGINS_SENTENCE).add(word);
@@ -127,13 +126,11 @@ public class Markov
         {
             words.put(word, new ArrayList<>());
         }
-
         prevWord = word;
     }
 
     /**
      * Generates a random sentence.
-     *
      * @return generated sentence
      */
     public String getSentence() {
